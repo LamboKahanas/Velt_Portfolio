@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Your Name | Portfolio",
+  title: "Velt Jade | Portfolio",
   description: "Personal portfolio showcasing projects, skills, and experience.",
 };
 
